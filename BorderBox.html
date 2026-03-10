@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BorderBox</title>
+    <style>
+        .box-one{
+            background-color: rgb(190, 66, 66);
+            padding:10px;
+            height:100px;
+            width:100px;
+            border: 30px solid rgb(138, 241, 34);
+            margin: 100px;
+            box-sizing: content-box;
+        }
+        .box-two{
+             background-color: rgb(64, 196, 236);
+            padding:10px;
+            height:100px;
+            width:100px;
+            border: 30px solid rgb(155, 44, 140);
+            margin: 60px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+<h4>CSS BorederBox Model</h4> 
+ 
+<div class="box-one"> 
+   Hello!Are you fine..
+</div>
+    
+<div class="box-two">
+    This is Box-Two.
+</div>
+</body>
+</html>
